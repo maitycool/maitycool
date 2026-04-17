@@ -32,4 +32,4 @@
 ---
 
 ## 📫 Connect With Me
-- LinkedIn: (add your link)
+- LinkedIn: https://www.linkedin.com/in/deepak-maity-9bb01b87/
