@@ -89,7 +89,7 @@ Superpower  : Transforming raw data into
 |:---:|:--------|:-------|:-----|:----:|:------:|
 | 01 | **Full Stack GenAI Bootcamp** | Generative AI | LLMs · RAG · Agentic AI | [🔗 Repo](https://github.com/maitycool/Full-Stack-Gen-AI-Bootcams) | ✅ Live |
 | 02 | **Python ML & DL Hub** | Machine Learning | Python · Scikit-learn · TensorFlow | [🔗 Repo](https://github.com/maitycool/Python) | ✅ Live |
-| 03 | **RAG Enterprise Chatbot** | GenAI · NLP | LangChain · OpenAI · Vector DB | 🔧 Coming Soon | 🚧 |
+| 03 | **RAG Enterprise Chatbot** | GenAI · NLP | LangChain · OpenAI · Vector DB | [🔗 Repo](https://github.com/maitycool/Full-Stack-Gen-AI-Bootcams/tree/main) | ✅ Live |
 | 04 | **Power BI + GenAI Dashboard** | BI + AI | Power BI · DAX · LLM APIs | 🔧 Coming Soon | 🚧 |
 | 05 | **Multi-Agent AI System** | Agentic AI | LangGraph · Python · REST | 🔧 Coming Soon | 🚧 |
 | 06 | **Fabric Lakehouse Pipeline** | Data Engineering | Microsoft Fabric · Databricks · PBI | 🔧 Coming Soon | 🚧 |
